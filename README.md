@@ -1,5 +1,14 @@
 # Epidemic music disk (1994), in JavaScript
 
+<!-- screenshots -->
+<p align="center">
+<a href="https://kassoulet.github.io/Epidemic_Musicdisk/"><img src="figures/screenshots/1.webp" width="24%" alt="Screenshot 1"></a>
+<a href="https://kassoulet.github.io/Epidemic_Musicdisk/"><img src="figures/screenshots/2.webp" width="24%" alt="Screenshot 2"></a>
+</p>
+
+Pictures of the web port. [Play it in the browser](https://kassoulet.github.io/Epidemic_Musicdisk/).
+<!-- /screenshots -->
+
 A browser port of **Epidemic**, the 1994 multi-group music disk by Renaissance / iCE (18 S3M tunes, DOS, 386+).
 The program was reverse-engineered rather than re-imagined: graphics, fonts, palettes, texts, layout, fades,
 particle field, button sprites and the rat mouse cursor all come from `EPIDEMIC.EXE` itself.
